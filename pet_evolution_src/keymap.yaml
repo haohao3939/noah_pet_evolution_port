@@ -1,0 +1,20 @@
+---
+# For key names, check QKeyCode_lookup in qapi-types-ui.c
+keymap:
+  row-0:
+    col-0: "right"  # RIGHT
+    col-1: "left"   # LEFT
+    col-2: "f2"     # SOUND
+    col-3: "equal"  # VOL+
+  row-1:
+    col-0: "up"     # UP
+    col-1: "down"   # DOWN
+    col-2: "f1"     # MENU
+    col-3: "minus"  # VOL-
+  row-2:
+    col-0: "ret"    # ENTER
+    col-1: "esc"    # ESCAPE
+    col-2: "pgdn"   # PAGE DOWN
+    col-3: "pgup"   # PAGE UP
+  row-3:
+    col-4: "f12"    # POWER
